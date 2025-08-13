@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Caterpillar Network Limited · Mobile Internet Solutions</title>
+  <meta name="description" content="Caterpillar Network Limited is a Hong Kong–based company focused on mobile internet products and services, including game publishing, app development, user growth, and analytics." />
+  <style>
+    :root{
+      /* Professional blue palette with warm accent */
+      --ink:#0e1626;         /* heading text */
+      --body:#2a3446;        /* body text */
+      --muted:#6c7890;       /* secondary */
+      --bg:#f6f7fb;          /* page bg */
+      --card:#ffffff;        /* card bg */
+      --line:#e5e9f2;        /* borders */
+      --blue:#2559ff;        /* primary */
+      --teal:#00a6a6;        /* accent */
+      --gold:#d4af37;        /* subtle brand highlight */
+      --radius:16px;
+      --shadow:0 16px 48px rgba(14,22,38,.08);
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;background:var(--bg);color:var(--body);font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji"}
+    img{max-width:100%;display:block}
+    a{color:var(--blue);text-decoration:none}
+    .wrap{max-width:1140px;margin:0 auto;padding:72px 20px}
+
+    /* Headings */
+    h1,h2,h3{color:var(--ink);margin:0 0 12px}
+    h1{font-size:clamp(2rem,3.8vw,3rem);line-height:1.15;letter-spacing:.2px}
+    h2{font-size:clamp(1.35rem,2.2vw,1.9rem)}
+    h3{font-size:clamp(1.1rem,1.6vw,1.25rem)}
+    p.lead{font-size:clamp(1rem,1.3vw,1.1rem);color:var(--muted)}
+
+    /* Layout */
+    .grid{display:grid;gap:24px}
+    .grid-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .grid-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+    @media (max-width:900px){.grid-2,.grid-3{grid-template-columns:1fr}}
+
+    /* Card */
+    .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:22px}
+
+    /* Buttons */
+    .btn{display:inline-flex;align-items:center;gap:.5rem;padding:.85rem 1.1rem;border-radius:12px;border:1px solid var(--line);background:linear-gradient(180deg,#fff,#f4f6fb);color:var(--ink);font-weight:700;transition:.25s}
+    .btn:hover{transform:translateY(-1px);box-shadow:0 10px 28px rgba(37,89,255,.15);border-color:#dfe5f2}
+    .btn-primary{background:linear-gradient(180deg,#2e5bff,#2047d9);color:#fff;border-color:#2047d9}
+
+    /* Hero */
+    #hero{position:relative;overflow:hidden}
+    #hero .bg{position:absolute;inset:0;background:
+      radial-gradient(120% 120% at 100% 0%, rgba(37,89,255,.18), rgba(37,89,255,0) 60%),
+      radial-gradient(140% 120% at 0% 100%, rgba(0,166,166,.18), rgba(0,166,166,0) 60%),
+      linear-gradient(180deg,#eef2ff,#f8f9ff);
+      z-index:0}
+    #hero .wrap{position:relative;z-index:1;padding-top:92px;padding-bottom:92px}
+    .kicker{display:inline-block;padding:.35rem .6rem;border-radius:999px;background:#eef2ff;color:#2e5bff;border:1px solid #dfe7ff;font-weight:700;letter-spacing:.2px}
+
+    /* Icon chips */
+    .chip{display:inline-flex;align-items:center;gap:.5rem;padding:.45rem .7rem;border-radius:999px;border:1px solid var(--line);background:#fbfcff;color:var(--body);font-weight:600}
+    .chip::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 3px rgba(212,175,55,.18)}
+
+    /* Services */
+    .service h3{margin-bottom:6px}
+    .service p{color:var(--muted)}
+
+    /* Logos (placeholders) */
+    .logos{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px}
+    .logo{height:44px;border-radius:10px;border:1px dashed #dfe4ee;background:
+      repeating-linear-gradient(45deg, #f4f6fb 0 6px, #eef1f7 6px 12px)}
+    @media (max-width:900px){.logos{grid-template-columns:repeat(3,1fr)}}
+
+    /* Form */
+    label{display:block;margin:.35rem 0 .25rem;color:var(--ink);font-weight:700}
+    input,textarea{width:100%;padding:.85rem;border-radius:12px;border:1px solid var(--line);background:#fdfdff;color:var(--ink)}
+    input:focus,textarea:focus{outline:none;border-color:#cfd6e6;box-shadow:0 6px 22px rgba(37,89,255,.12)}
+    .success{display:none;margin-top:10px;padding:10px 12px;border-radius:12px;background:rgba(0,166,166,.08);border:1px solid rgba(0,166,166,.35);color:#0b5b5b}
+
+    /* Footer */
+    footer{padding:28px 20px;text-align:center;color:var(--muted);border-top:1px solid var(--line);background:#fbfcff}
+
+    /* Subtle reveal */
+    .reveal{opacity:0;transform:translateY(14px);transition:opacity .7s ease,transform .7s ease}
+    .reveal.in{opacity:1;transform:none}
+  </style>
+  
+  <!-- Structured data for Organization -->
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Organization",
+    "name":"Caterpillar Network Limited",
+    "url":"https://example.com/",
+    "email":"hongxiao.liu@caterpillarhk.info",
+    "address":{
+      "@type":"PostalAddress",
+      "streetAddress":"RM A5, 7/F, ASTORIA BUILDING, NO.34 ASHLEY ROAD",
+      "addressLocality":"Tsim Sha Tsui",
+      "addressRegion":"Kowloon",
+      "postalCode":"",
+      "addressCountry":"HK"
+    }
+  }
+  </script>
+</head>
+<body>
+  
+  <!-- HERO -->
+  <header id="hero">
+    <div class="bg"></div>
+    <div class="wrap">
+      <span class="kicker">Caterpillar Network Limited</span>
+      <h1>Mobile Internet products and growth solutions</h1>
+      <p class="lead">We design, publish, and scale mobile internet experiences. From game publishing and app development to user acquisition and analytics, we help products grow globally with a Hong Kong footprint.</p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:18px">
+        <a class="btn btn-primary" href="#contact">Contact us</a>
+        <a class="btn" href="#services">Our services</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="wrap grid grid-2">
+      <div class="card reveal">
+        <h2>Who we are</h2>
+        <p class="lead">Caterpillar Network Limited is a Hong Kong–based company focused on mobile internet businesses. We combine product craftsmanship with data-driven growth to deliver reliable, compliant, and scalable experiences for users worldwide.</p>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px">
+          <span class="chip">Hong Kong entity</span>
+          <span class="chip">Mobile games and apps</span>
+          <span class="chip">User acquisition</span>
+          <span class="chip">Analytics and monetization</span>
+        </div>
+      </div>
+      <div class="card reveal">
+        <h2>What we do</h2>
+        <p class="lead">We build and publish mobile titles, operate live services, run campaign experiments, and support partners with UA, ASO, and monetization. Our processes emphasize security, privacy, and long-term player value.</p>
+        <div class="logos" aria-label="sample partners (placeholder)">
+          <div class="logo" title="Partner"></div>
+          <div class="logo" title="Partner"></div>
+          <div class="logo" title="Partner"></div>
+          <div class="logo" title="Partner"></div>
+          <div class="logo" title="Partner"></div>
+          <div class="logo" title="Partner"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="wrap">
+      <h2 class="reveal">Services</h2>
+      <div class="grid grid-3">
+        <div class="card service reveal">
+          <h3>Game publishing</h3>
+          <p>Soft-launch planning, live ops, content updates, and platform submissions across regions.</p>
+        </div>
+        <div class="card service reveal">
+          <h3>App development</h3>
+          <p>From prototypes to production, with performance tuning, crash analytics, and release pipelines.</p>
+        </div>
+        <div class="card service reveal">
+          <h3>User acquisition</h3>
+          <p>Creative testing, campaign optimization, channel mix, and attribution best practices.</p>
+        </div>
+        <div class="card service reveal">
+          <h3>Monetization</h3>
+          <p>Ad mediation, in-app purchase design, pricing experiments, and compliance checks.</p>
+        </div>
+        <div class="card service reveal">
+          <h3>Data and insights</h3>
+          <p>Event taxonomy, cohort analysis, retention and revenue modeling, and dashboards.</p>
+        </div>
+        <div class="card service reveal">
+          <h3>Localization and support</h3>
+          <p>Language adaptation, community operations, help desk workflows, and knowledge base.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HONG KONG ADDRESS / CONTACT BLOCK -->
+  <section id="contact">
+    <div class="wrap grid grid-2">
+      <div class="card reveal">
+        <h2>Contact</h2>
+        <p class="lead">For business inquiries and partnership opportunities.</p>
+        <ul>
+          <li>Email: <a href="mailto:hongxiao.liu@caterpillarhk.info">hongxiao.liu@caterpillarhk.info</a></li>
+          <li>Address: RM A5, 7/F, ASTORIA BUILDING, NO.34 ASHLEY ROAD, Tsim Sha Tsui, Kowloon, Hong Kong</li>
+        </ul>
+        <p class="lead" style="margin-top:12px">We typically respond within two business days.</p>
+      </div>
+      <div class="card reveal">
+        <h2>Write to us</h2>
+        <form id="msgForm">
+          <label>Name *</label>
+          <input type="text" required />
+          <label>Email *</label>
+          <input type="email" required />
+          <label>Message *</label>
+          <textarea rows="5" required></textarea>
+          <button type="submit" class="btn btn-primary" style="margin-top:10px">Send message</button>
+          <div id="ok" class="success">Your message has been sent. We will get back to you shortly.</div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRIVACY (LITE) -->
+  <section id="privacy">
+    <div class="wrap">
+      <div class="card reveal">
+        <h2>Privacy</h2>
+        <p class="lead">We collect only the information necessary to operate and improve our mobile products, such as diagnostics and aggregated analytics. We do not sell personal data. For privacy inquiries, contact <a href="mailto:hongxiao.liu@caterpillarhk.info">hongxiao.liu@caterpillarhk.info</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="wrap" style="padding:16px 20px">
+      <div>© <span id="year"></span> Caterpillar Network Limited. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script>
+    // year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // simple toast on submit
+    const form = document.getElementById('msgForm');
+    const ok = document.getElementById('ok');
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      ok.style.display = 'block';
+      setTimeout(()=> ok.style.display='none', 5000);
+      form.reset();
+    });
+
+    // reveal on scroll
+    const io = new IntersectionObserver((es)=>{
+      es.forEach(x=>{ if(x.isIntersecting){ x.target.classList.add('in'); io.unobserve(x.target);} });
+    },{threshold:0.12});
+    document.querySelectorAll('.reveal').forEach(el=> io.observe(el));
+  </script>
+</body>
+</html>
